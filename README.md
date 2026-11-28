@@ -18,7 +18,7 @@ Luna is a Lua executor script that runs a complete music player inside any Roblo
 Paste into your executor and run:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_NAME/Luna/main/Luna.lua", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/johnnygoodboy333-blip/Luna/main/Luna.lua", true))()
 ```
 
 > Tested on Synapse X, KRNL, Fluxus, and Solara. Requires an executor with `writefile`, `readfile`, and `httpRequest` support.
